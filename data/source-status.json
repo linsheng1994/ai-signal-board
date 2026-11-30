@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T01:07:38.445717Z",
+  "generated_at": "2026-11-30T10:18:05.501145Z",
   "sites": [
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 483,
+      "duration_ms": 515,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 328,
+      "duration_ms": 340,
       "error": null
     },
     {
@@ -22,31 +22,31 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 181378,
-      "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
+      "duration_ms": 709,
+      "error": "526 Server Error: <none> for url: https://iris.findtruman.io/web/info_flow"
     },
     {
       "site_id": "bestblogs",
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 792,
+      "duration_ms": 583,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3037,
-      "duration_ms": 1321,
+      "item_count": 3040,
+      "duration_ms": 1140,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 71,
-      "duration_ms": 1260,
+      "item_count": 70,
+      "duration_ms": 746,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 4951,
+      "duration_ms": 5563,
       "error": "HTTPSConnectionPool(host='ai.hubtoday.app', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
     },
     {
@@ -62,15 +62,15 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1184,
+      "duration_ms": 1484,
       "error": null
     },
     {
       "site_id": "aihot",
       "site_name": "AI今日热榜",
       "ok": true,
-      "item_count": 478,
-      "duration_ms": 286,
+      "item_count": 491,
+      "duration_ms": 474,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 126,
-      "duration_ms": 814,
+      "duration_ms": 2623,
       "error": null
     }
   ],
@@ -88,9 +88,9 @@
     "aihubtoday"
   ],
   "zero_item_sites": [],
-  "fetched_raw_items": 4882,
-  "items_before_topic_filter": 2325,
-  "items_in_24h": 344,
+  "fetched_raw_items": 4897,
+  "items_before_topic_filter": 2283,
+  "items_in_24h": 449,
   "rss_opml": {
     "enabled": false,
     "path": null,
