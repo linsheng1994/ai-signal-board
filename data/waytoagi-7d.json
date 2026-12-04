@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T08:52:09.678542Z",
+  "generated_at": "2026-12-04T17:44:27.294166Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
   "latest_date": "2026-12-03",
-  "count_today": 4,
+  "count_today": 7,
   "updates_today": [
     {
       "date": "2026-12-03",
@@ -14,6 +14,11 @@
     },
     {
       "date": "2026-12-03",
+      "title": "让 Agent 定时发简报、自动跟进任务，光加一个定时器还不够：它得记住进度、应对中断，也得知道什么时候该请示、什么时候别打扰。本文拆解了 Anthropic 的常驻 Agent 架构，讲清事件接收、定时唤醒、记忆保存、权限控制和结果通知如何配合。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-03",
       "title": "算力有限，大模型还能把复杂任务做到什么程度？MiniMax 发布 M4，支持百万 Token 上下文，通过改进模型结构、降低显存占用和适配多种芯片，把更多算力投入训练与推理。官方展示了代码短片、游戏开发、零件级建模，以及 24 小时从零构建浏览器的案例。一起看看效果如何！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
@@ -24,11 +29,21 @@
     },
     {
       "date": "2026-12-03",
+      "title": "明明装好了 Claude Code，为什么终端还提示“找不到命令”？这篇从敲下 claude 的那一刻讲起，把终端窗口、命令解释器、PATH、软链接和执行权限串起来，带你看懂电脑如何找到程序并启动它。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-03",
       "title": "企业经营中有一个长期存在的矛盾：越有价值的经验，往往越难复制。有些能力很难传给新人，更难复制到一百家门店、一千个客户身上。AI 正在改变这种限制。从美妆、传统制造到跨境出海，借助越来越便宜的通用智能，把过去难以复制的行业经验变成可以规模化的经营能力，甚至催生出新的商业模式。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 36,
+  "count_7d": 34,
   "updates_7d": [
     {
       "date": "2026-12-03",
@@ -37,6 +52,11 @@
     },
     {
       "date": "2026-12-03",
+      "title": "让 Agent 定时发简报、自动跟进任务，光加一个定时器还不够：它得记住进度、应对中断，也得知道什么时候该请示、什么时候别打扰。本文拆解了 Anthropic 的常驻 Agent 架构，讲清事件接收、定时唤醒、记忆保存、权限控制和结果通知如何配合。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-03",
       "title": "算力有限，大模型还能把复杂任务做到什么程度？MiniMax 发布 M4，支持百万 Token 上下文，通过改进模型结构、降低显存占用和适配多种芯片，把更多算力投入训练与推理。官方展示了代码短片、游戏开发、零件级建模，以及 24 小时从零构建浏览器的案例。一起看看效果如何！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
@@ -47,7 +67,17 @@
     },
     {
       "date": "2026-12-03",
+      "title": "明明装好了 Claude Code，为什么终端还提示“找不到命令”？这篇从敲下 claude 的那一刻讲起，把终端窗口、命令解释器、PATH、软链接和执行权限串起来，带你看懂电脑如何找到程序并启动它。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-03",
       "title": "企业经营中有一个长期存在的矛盾：越有价值的经验，往往越难复制。有些能力很难传给新人，更难复制到一百家门店、一千个客户身上。AI 正在改变这种限制。从美妆、传统制造到跨境出海，借助越来越便宜的通用智能，把过去难以复制的行业经验变成可以规模化的经营能力，甚至催生出新的商业模式。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
@@ -183,31 +213,6 @@
     {
       "date": "2026-11-29",
       "title": "Xcode 的无线调试通常只有在 Mac 与设备处于同一网络时才能工作。借助 RoamRun 和 Tailscale，你可以把 Mac 留在家里，随身带走设备，并像往常一样继续从 Xcode 构建、运行和调试。它支持 iPhone、iPad、Apple Vision Pro 和 Apple TV。快来试试！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "进货价和海外售价差了好几倍，出单后却发现没赚到钱？作者从新手最容易忽略的成本讲起，梳理了选市场、找供应商、测款、物流和收款的入门路径，也分享了用 AI 辅助比价、制作商品页面和分析广告的方法。资金有限、想尝试跨境电商的朋友，可以重点看“能不能卖、能不能赚、卖不卖得动”这三个判断，先小批量验证，再考虑备货与扩张。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "用户一多，网站就变慢，该加服务器、上缓存，还是先查数据库？这篇用五张图串起高并发系统的关键问题：如何分担请求、减少重复查询、保证数据可靠，以及在流量突然上涨时，让任务排队、限制请求，避免整个服务被拖垮。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "提示词越写越长，工具和子 Agent 越加越多，系统却更贵、更容易出错？大雨这篇文章结合 AIE 大会与多个团队的实践，提醒我们：为旧模型设计的补救措施，可能正在限制新模型发挥。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "想用 Google 做 AI 视频，却被 Gemini、Flow、Neon 这些名字绕晕了？作者把五种使用方式按场景拆开：聊天生成短片、用工作台组织镜头、写代码做动画，再到让 Agent 自动执行和通过 API 批量生成，或许可以帮你理清各自适合做什么。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "同样让 AI 操作电脑，为什么有的会抢走鼠标，有的却能在后台安静干活？一同来了解下！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
