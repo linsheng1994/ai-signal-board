@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:53:01.935629Z",
+  "generated_at": "2026-12-06T22:38:50.274457Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
@@ -43,7 +43,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 45,
+  "count_7d": 39,
   "updates_7d": [
     {
       "date": "2026-12-06",
@@ -238,36 +238,6 @@
     {
       "date": "2026-12-01",
       "title": "作者分享了一套长文创作流程：用NotebookLM 整理资料，再用Gemini把文章结构、封面和配图规范提炼成可复用的 Skill，可以减少反复交代和风格跑偏。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "还在用 K8s、传统数据库这套老架构跑 Agent？这很容易埋下昂贵的隐患。大雨汇集了 AIE Shanghai 多家一线团队的实战经验，拆解了沙箱、分层存储、推理网关四层 Agent 底座，给出了算力采购的临界点、网页读取降本方案，并按业务体量提供了详细的选型标准与上线自检清单，或许可以帮助你管住 AI 预算。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "让 AI 生成一段视频不难，难的是改下一版时，还得重新上传素材、交代背景。卡尔尝试把 Seedance Managed Agents 接进常用 Agent，让参考图、脚本和历史任务留在同一段创作过程中，并用系列海报、产品宣传片和悬疑短剧验证效果。一起看看最终的效果到底如何！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "想利用碎片时间做开发的开发者可以参考饼干哥哥这套实战思路。而且这套方法也不只适合老手写后端。上班族只有碎片时间做独立小工具的也可以上手试试。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "关于AI 影像、音乐和数字艺术，新时代创作者们已经做到哪一步了？这份瓦卡奖／新超创大会资料汇总了 11 月 27-29日三天完整的分享内容，涵盖创作者圆桌、视觉研讨、产品发布、艺术展映和颁奖活动。没能到现场的小伙伴儿，可以从这里按主题找到感兴趣的分享，看看同行如何探索新表达、推进作品与商业应用。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "AI 视频画面越来越精美，为什么观众还是不愿看？赛博大福复盘了自己护肤科普账号「皮囊管理局」的创建历程。做内容 IP 和品牌营销的朋友，可以重点看看，让一次创意能持续更新。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "AI 写代码快了，项目上线却没快，问题到底出在哪？大雨结合在 AIE 大会看到的一线案例做了一些总结复盘，给出了几条落地思路。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
