@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:54:58.437442Z",
+  "generated_at": "2026-12-08T16:15:28.732028Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
@@ -48,7 +48,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 39,
+  "count_7d": 33,
   "updates_7d": [
     {
       "date": "2026-12-07",
@@ -213,36 +213,6 @@
     {
       "date": "2026-12-03",
       "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "都说贵有贵的道理，选大模型时最省事、也最昂贵的偷懒方式，就是拉出公开排行榜。模型选了榜单第一，为什么账单更贵、响应更慢，业务效果却没变好？大雨结合 AIE 大会案例，拆解了下企业选型的常见误区。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "过去几十年，企业与客户之间最直接、最自然的沟通方式，一直是语言。但语言交互也是企业经营中最昂贵的环节之一。这次 AIE Shanghai 2026 上，来自新加坡国立大学、Daily.co 和 Cookiy Labs 的一线团队，分享了他们在语音识别、实时交互、自动化评测和商业应用中踩过的坑。这些经验值得每一个正在考虑引入语音 AI 的企业认真研究。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "每天想选题、查竞品，时间却花在各个平台来回翻资料上。元子分享了自己使用 Newmax 的经历：通过连接器获取小红书、抖音、X 等平台的内容，再交给模型整理，辅助选题、产品推广、竞品分析和账号起步。看看效果如何！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "模型越订越多，项目却未必做得更省心。老金从 Codex、Gemini 的额度动态聊起，分享了自己开发产品的分工。哪些检查该留、哪些复杂度没必要加，这份真实项目经验能帮你把时间花在真正影响交付的地方。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "把目标放大 10 倍甚至 100 倍，以今天模型的能力，可能比你想的更容易实现。 你需要跨过两道心理门槛，一道来自你对模型的判断，另一道来自模型对自己的判断。跨过去后，真正让你停下来的往往是怎么验证结果、怎么决定是否发布，以及什么时候该叫停。这篇文章主要谈这三件事。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Midjourney 终于上线了 Niji V8 模型，阿真实测对比了前两代在人物动态、光影和画面细节上的进步，也指出文字气泡和角色配饰一致性仍有短板。文中附有多种画风的中英提示词、参数和参考图用法，可以边看效果边复现：用它探索风格、生成初稿，再人工核对细节，比单看“审美天花板”的评价更有参考价值。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
