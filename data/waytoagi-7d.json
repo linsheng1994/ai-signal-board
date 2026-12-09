@@ -1,55 +1,85 @@
 {
-  "generated_at": "2026-12-08T16:15:28.732028Z",
+  "generated_at": "2026-12-09T01:59:57.997601Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
-  "latest_date": "2026-12-07",
-  "count_today": 8,
+  "latest_date": "2026-12-08",
+  "count_today": 7,
   "updates_today": [
     {
-      "date": "2026-12-07",
-      "title": "语音模型一周一个新名字，做配音时该先打开哪个页面？这篇把近期 AI 声音模型整理成了两张表，你可以按需选择。",
+      "date": "2026-12-08",
+      "title": "这篇万字实操讲了个叫 Orca 的工具，让一个 AI 当总管拆任务，其余八个AI分头干活，还能按设定时间自动巡检。作者就挂着 9 个 “AI 员工” 和 13 条自动任务，从「写代码的人」变成「定规矩、派任务、验收和拍板的人」。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-07",
-      "title": "每天刷十几个平台，看到的却是同一条 AI 新闻反复搬运，还总怕漏掉新东西。卡尔分享了自己的信息筛选流程：用 X List 追踪一手来源，通过 Grok Bot 定时检索、溯源去重，再结合圈内转发和 XHunt 热榜，补充关注列表之外的新发现。",
+      "date": "2026-12-08",
+      "title": "过去三天，作者用 Antigravity 里的 Gemini 4 Neon + Google Flow 这套组合，全程没打开过一次 AE，跑出了 5 条很有质感的真实商业大片：喜茶、霸王茶姬、茶百道、瑞幸、Manner。看看他是怎么做的？",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-07",
-      "title": "在同一个任务里，智能体的数量从 1 个增长到 500 个，谁来负责定义它的权限、采纳的业务口径和责任边界？这篇文章讲解了企业在把业务交给 AI 之前必须补上的四层治理。",
+      "date": "2026-12-08",
+      "title": "装好 Antigravity 就敲提示词，等于没装。作者翻完 230 个社区插件，挑出了 10 个共 49.2 万星的开源插件。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-07",
-      "title": "从 M3 受挫到 M4 发布，MiniMax 做了哪些调整，为什么创始人仍只给新模型打 50 分？Kyle 的伙伴日复盘，把组织重整、行业专家参与训练，以及算力受限下重做基础设施的过程串了起来，也梳理了 H3 视频模型和待开源的 Harness 动向。",
+      "date": "2026-12-08",
+      "title": "沙箱是一个很反直觉的东西。平时不管是在学校学操作系统，还是在公司写业务代码，大家接触的都是“怎么让程序跑起来”；很少有人一上来就去想“怎么把一个不可信的程序关在系统里”。这是沙箱系列第 2 篇，先把最容易漏的这个缺口堵上。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-07",
-      "title": "一句“帮我优化一下”，AI 很容易改两处就交差；换成“快 100 倍”，又该怎么防止它乱改、虚报成果？老金拆解了土豆姐的几组提示词。一起看看都有哪些小秘诀！",
+      "date": "2026-12-08",
+      "title": "如果你最近在用 Claude Code 和 Codex，或者在折腾 Antigravity、Grok Bot 写代码，这周大概率在 X（Twitter）上被同一个名字刷屏了：「土豆姐」。一起看看她的一些实战方法论合集。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-07",
-      "title": "HappyWan 是面向剧情、广告和多语言内容创作的多模态视频生成模型。单次生成最长 45 秒，多模态参考最多 70 个。这份 HappyWan 案例库覆盖剧情短片、商品广告、动作场面和视频编辑，逐条标出运镜、角色一致性、材质与情绪表达的观察点。欢迎一起来共创！",
+      "date": "2026-12-08",
+      "title": "全新发布的HappyWan视频生成大模型，在生成时长、参考能力、画面质感、编辑能力及多语言适配上全面升级。我们不断突破真实感、一致性、可控性与创作智能的能力边界，将新一代视频创作能力融为一体，拓展视频创作的更多可能性。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-07",
-      "title": "AI 视频可能做了几十版素材，但一放到现场屏幕上就全部不可用，问题通常出在流程上，而不是模型上。这篇拆解了 Yuri 百米巨幕 AI 演唱会使用的工作流，适合做 MV、演出 VJ 的创作者参考。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "AI 能写歌、翻唱、配音了，作品发布后能否获得收益，又有哪些授权边界？本期《AI 音乐周刊》把创作工具与行业规则放在一起看，梳理版权争议、平台分成变化，以及视频配音、照片成歌、旋律生成歌曲等新功能。",
+      "date": "2026-12-08",
+      "title": "全公司都在用 AI，账号也发了，可这半年真正干成的事变多了吗？MIT 追踪 300 多个企业项目，其中 95% 对利润的贡献几乎为 0。Anthropic 的随机实验更直白：免费提供每月 200 美元的会员，采用率一度升到 80%，最终交出的成果只多了 4%。背后究竟是什么原因呢？",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 33,
+  "count_7d": 40,
   "updates_7d": [
+    {
+      "date": "2026-12-08",
+      "title": "这篇万字实操讲了个叫 Orca 的工具，让一个 AI 当总管拆任务，其余八个AI分头干活，还能按设定时间自动巡检。作者就挂着 9 个 “AI 员工” 和 13 条自动任务，从「写代码的人」变成「定规矩、派任务、验收和拍板的人」。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "过去三天，作者用 Antigravity 里的 Gemini 4 Neon + Google Flow 这套组合，全程没打开过一次 AE，跑出了 5 条很有质感的真实商业大片：喜茶、霸王茶姬、茶百道、瑞幸、Manner。看看他是怎么做的？",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "装好 Antigravity 就敲提示词，等于没装。作者翻完 230 个社区插件，挑出了 10 个共 49.2 万星的开源插件。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "沙箱是一个很反直觉的东西。平时不管是在学校学操作系统，还是在公司写业务代码，大家接触的都是“怎么让程序跑起来”；很少有人一上来就去想“怎么把一个不可信的程序关在系统里”。这是沙箱系列第 2 篇，先把最容易漏的这个缺口堵上。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "如果你最近在用 Claude Code 和 Codex，或者在折腾 Antigravity、Grok Bot 写代码，这周大概率在 X（Twitter）上被同一个名字刷屏了：「土豆姐」。一起看看她的一些实战方法论合集。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "全新发布的HappyWan视频生成大模型，在生成时长、参考能力、画面质感、编辑能力及多语言适配上全面升级。我们不断突破真实感、一致性、可控性与创作智能的能力边界，将新一代视频创作能力融为一体，拓展视频创作的更多可能性。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "全公司都在用 AI，账号也发了，可这半年真正干成的事变多了吗？MIT 追踪 300 多个企业项目，其中 95% 对利润的贡献几乎为 0。Anthropic 的随机实验更直白：免费提供每月 200 美元的会员，采用率一度升到 80%，最终交出的成果只多了 4%。背后究竟是什么原因呢？",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
     {
       "date": "2026-12-07",
       "title": "语音模型一周一个新名字，做配音时该先打开哪个页面？这篇把近期 AI 声音模型整理成了两张表，你可以按需选择。",
