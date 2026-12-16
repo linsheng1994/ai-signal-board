@@ -1,50 +1,85 @@
 {
-  "generated_at": "2026-12-15T12:07:56.412178Z",
+  "generated_at": "2026-12-16T06:02:46.214215Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
-  "latest_date": "2026-12-14",
+  "latest_date": "2026-12-15",
   "count_today": 7,
   "updates_today": [
     {
-      "date": "2026-12-14",
-      "title": "看到喜欢的网页或 APP，截图丢给 AI 去复刻，布局能还原个七八分，但字体、间距、交互动效总差点意思。作者结合自己从零开发产品和修改现有原型的经验，分享了 5 种让 AI 还原页面的方法。",
+      "date": "2026-12-15",
+      "title": "让 Claude Code 修 Bug 的同时，想让 Codex 开发新功能，又担心两个 AI 互相覆盖代码？开源工具 Orca 给每个 AI 分配了独立的工作空间，还能在同一个界面查看进度、对比结果，甚至让三个 AI 同时完成一个任务，择优录用。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-14",
-      "title": "卡尔消耗了6亿 Token，专门为GPT-6.3 Astra打磨并开源了一套交互式3D PPT Skill。从高精度建模、光影处理到旁白配音，再到让 AI 自己回看视频、检查音画错位，整套流程都能自动完成，建模时间也从 7 小时缩短到 2 小时左右。做教学课件、科普内容和产品演示的朋友，推荐看看文中的实测效果！",
+      "date": "2026-12-15",
+      "title": "模型升级到 GPT-6.3 Astra，之前精心打磨的提示词还需要保留吗？OpenAI 在官方指南中建议，尝试逐条删掉笼统的指令，只保留真正影响交付结果的要求，再用相同的任务对比修改前后的效果。官方还公开了部分 Codex 系统提示词，涵盖如何让 AI 保持独立判断、遇到困难主动换思路、及时汇报进度，以及撰写对外文案、制作 3D 动画等具体场景。想优化现有提示词的朋友，可以直接参考官方的写法。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-14",
-      "title": "做 AI 视频时，经常能刷到让人眼前一亮的画风，却不知道叫什么，更不知道该怎么用提示词还原。继上期分享 13 种私藏画风后，作者又整理了 19 种美术风格、19 张高清参考图和 77 组中文提示词，每种画风都标注了适合的创作题材。一起来看看！",
+      "date": "2026-12-15",
+      "title": "收藏了不少爆款视频和图文，想借鉴它们的创意，却不知道怎么换成自己的内容？作者用popost实测复刻了 TikTok 上播放量超 649 万的解压视频、抖音热门动画和 Instagram 轮播图文。这篇保姆级教程，从工具安装、拆解爆款逻辑到替换人物和场景、调整画面细节，都附有实操案例和可复用的提示词。你也可以从收藏夹里挑一条喜欢的作品，跟着教程试试！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-14",
-      "title": "作者用 H3 实测了 100 组运镜提示词，涵盖基础推拉、环绕跟拍、转场变焦、无人机航拍等 10 大类。其中 88 组完全通过，另外 12 组也逐一标注了失败原因和修改方法。文末还总结了 5 条避坑经验，大部分提示词只需替换主体和场景就能直接复用。",
+      "date": "2026-12-15",
+      "title": "剪视频时，为了几秒钟的画面，翻遍素材库也找不到合适的音效。因为自己深受其扰，大羽花了两个月，用 AI 给自己做了一款「大羽音效库」。这次新增的「声音设计大师」插件，可以直接在剪映、达芬奇等剪辑软件里使用。框选视频片段，就能一键生成与画面匹配的背景音乐、人物声音、环境声和特殊音效，还能通过提示词定制声音细节。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-14",
-      "title": "为什么有些产品界面看起来很精致，用起来却处处别扭？UI 决定产品长什么样，UX 则决定产品好不好用。作者从用户的一次完整操作出发，结合真实案例，拆解了那些影响使用体验的设计细节。",
+      "date": "2026-12-15",
+      "title": "作者从 OpenAI 官方精选的 21 个社区作品中，挑出了 10 个精彩案例，涵盖电影级动画、赛车游戏、全球飞行模拟器，甚至还有历史密文破译。部分案例附有原作者的制作思路和提示词，来看看还有哪些玩法值得尝试！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-14",
-      "title": "一项针对近 1000 名高中生的研究发现，使用 AI 辅助学习的学生，平时练习成绩高出 48%，可一旦拿走 AI，考试成绩反而比没用过 AI 的学生低了 17%。我们每天都在用 AI 学习，到底学会了多少？",
+      "date": "2026-12-15",
+      "title": "不用鼠标键盘，动动嘴就能让 AI 操作电脑、画设计图，甚至用 Premiere 剪视频。OpenAI 发布的 Skydive，在电脑操作基准测试中，完成了人类平均需要两小时的任务，用时不到两分钟。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-14",
-      "title": "AI 的记忆力越好，干活就越靠谱吗？Anthropic 做了个有趣的实验，让两个模型玩《宝可梦》，一个记了 413 份文件，只拿到 1 枚徽章；另一个只记了 10 份文件，却拿到了 4 枚徽章。结果如何呢？一起来看看！",
+      "date": "2026-12-15",
+      "title": "AI 模型更新这么快，每次有新模型发布，都得翻官网查价格、找测评看效果，到底哪个更适合自己，值不值得换？WaytoAGI「AI 模型档案」正式上线！目前已收录 133 份模型档案、1000+ 真人实测案例和 148 份官方手册，覆盖图片、视频、音乐语音、3D 和语言模型。除了模型能力、价格和第三方榜单，还能看到社区创作者的真实评价和实测作品，部分案例附有可直接复用的提示词。以后选模型、找玩法，都可以来这里逛逛！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 42,
+  "count_7d": 40,
   "updates_7d": [
+    {
+      "date": "2026-12-15",
+      "title": "让 Claude Code 修 Bug 的同时，想让 Codex 开发新功能，又担心两个 AI 互相覆盖代码？开源工具 Orca 给每个 AI 分配了独立的工作空间，还能在同一个界面查看进度、对比结果，甚至让三个 AI 同时完成一个任务，择优录用。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "模型升级到 GPT-6.3 Astra，之前精心打磨的提示词还需要保留吗？OpenAI 在官方指南中建议，尝试逐条删掉笼统的指令，只保留真正影响交付结果的要求，再用相同的任务对比修改前后的效果。官方还公开了部分 Codex 系统提示词，涵盖如何让 AI 保持独立判断、遇到困难主动换思路、及时汇报进度，以及撰写对外文案、制作 3D 动画等具体场景。想优化现有提示词的朋友，可以直接参考官方的写法。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "收藏了不少爆款视频和图文，想借鉴它们的创意，却不知道怎么换成自己的内容？作者用popost实测复刻了 TikTok 上播放量超 649 万的解压视频、抖音热门动画和 Instagram 轮播图文。这篇保姆级教程，从工具安装、拆解爆款逻辑到替换人物和场景、调整画面细节，都附有实操案例和可复用的提示词。你也可以从收藏夹里挑一条喜欢的作品，跟着教程试试！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "剪视频时，为了几秒钟的画面，翻遍素材库也找不到合适的音效。因为自己深受其扰，大羽花了两个月，用 AI 给自己做了一款「大羽音效库」。这次新增的「声音设计大师」插件，可以直接在剪映、达芬奇等剪辑软件里使用。框选视频片段，就能一键生成与画面匹配的背景音乐、人物声音、环境声和特殊音效，还能通过提示词定制声音细节。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "作者从 OpenAI 官方精选的 21 个社区作品中，挑出了 10 个精彩案例，涵盖电影级动画、赛车游戏、全球飞行模拟器，甚至还有历史密文破译。部分案例附有原作者的制作思路和提示词，来看看还有哪些玩法值得尝试！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "不用鼠标键盘，动动嘴就能让 AI 操作电脑、画设计图，甚至用 Premiere 剪视频。OpenAI 发布的 Skydive，在电脑操作基准测试中，完成了人类平均需要两小时的任务，用时不到两分钟。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AI 模型更新这么快，每次有新模型发布，都得翻官网查价格、找测评看效果，到底哪个更适合自己，值不值得换？WaytoAGI「AI 模型档案」正式上线！目前已收录 133 份模型档案、1000+ 真人实测案例和 148 份官方手册，覆盖图片、视频、音乐语音、3D 和语言模型。除了模型能力、价格和第三方榜单，还能看到社区创作者的真实评价和实测作品，部分案例附有可直接复用的提示词。以后选模型、找玩法，都可以来这里逛逛！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
     {
       "date": "2026-12-14",
       "title": "看到喜欢的网页或 APP，截图丢给 AI 去复刻，布局能还原个七八分，但字体、间距、交互动效总差点意思。作者结合自己从零开发产品和修改现有原型的经验，分享了 5 种让 AI 还原页面的方法。",
@@ -208,51 +243,6 @@
     {
       "date": "2026-12-10",
       "title": "AI 写的方案不够好，你却只能反复说“再优化一下”？作者从更换模型后的工作落差中发现：交付水平提高了，自己识别问题、指导修改的能力却未必跟上，尤其是职场新人，很容易跳过试错和反馈带来的成长。一起来看看他是如何解决的？",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "这份 OpenRouter 年度报告解读从平台真实调用数据出发，梳理了 Agent 用量增长、开源与闭源模型的分工，以及缓存和模型选择如何影响成本，解释了为什么跑分领先不一定意味着用得最多。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "老金分享了用 MiniMax Code M4 搭建个人股市量化分析流程的实战思路，从大盘板块研判、个股基本面估值筛选，到因子设计、买卖规则、回测验证一步步落地。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "文章写好了，怎么把它做成画面跟得上口播的视频？成峰把自己的 AI 剪辑流程拆成了七步：分镜、选风格、配音、出画面，再到配乐、音效和审片，每一步都配了可直接复用的提示词与开源工具。来上手试试！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "收藏了一堆 YouTube 教程，点开看了十分钟才发现没多少干货？作者用 Gemini Decision 1 做了开源选片插件，按实操含量、信息密度、软广等 16 个维度评分，还能切换“自媒体选题、硬核学习、日常防踩雷”三套标准。适合常刷教程、找选题的创作者和学习者，文中附有安装步骤，也延伸了素材筛选、生成内容质检等用法。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "招聘岗位变多了，为什么找工作还是很难？这份《2026 年末科技就业市场现状》报告深度解读，把“正在招聘”和“真正入职”的情况对比了下：产品经理相对抗跌，工程岗位内部明显分化，设计与用户研究承压，增长机会则延伸到 AI 落地、硬件和基础设施。准备求职、转型的朋友，可以重点看看不同岗位的技能要求如何变化，以及企业开始需要哪些能跨职能解决问题的人。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "小歪实测了 HappyWan 的局部编辑、45 秒短剧、动作参考和动态图形动画，还与 Seedance 2.5 做了音乐卡点同题对比，把亮点和不足都摆了出来。做短视频、短剧和产品广告的朋友，可以重点看看她怎么写提示词。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "同样的爆款提示词，别人出片自然，轮到自己却频频换脸、动作失控？作者拆解了 205 条 Muse 视频提示词和真实样片，帮你先看懂一种类型怎么做、哪里容易出错，再动手复用，比盲抄整套提示词更有章法。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Nano Banana 3发布了，阿真实测了商业摄影、中文海报和插画这些场景的出图效果。文中附有样图与提示词，也保留了翻车结果：人物一致性、多轮修改和复杂拆层仍不够稳定。对照这些案例，你也更容易判断哪些任务可以交给 AI，哪些环节还得自己把关。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Google AI Ultra 20x 附赠每月 2500 点 Colab 算力，是小团队做海外短视频的低成本利器。作者实测用命令行工具调度显卡，搭配自动停卡机制规避幽灵扣费，按时段选 T4、L4 等性价比机型，跑通声音克隆、数字人、MiniMax H3 带货视频，单条镜头仅一毛多。这套方案大幅降低内容批量试错成本，适合做 TikTok 带货、模型调试，同时把抢卡、显存溢出等踩坑经验一并给出。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
