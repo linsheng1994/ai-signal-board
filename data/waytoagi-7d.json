@@ -1,23 +1,83 @@
 {
-  "generated_at": "2026-12-17T17:17:46.350832Z",
+  "generated_at": "2026-12-17T21:25:48.552274Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
   "latest_date": "2026-12-17",
-  "count_today": 1,
+  "count_today": 7,
   "updates_today": [
     {
       "date": "2026-12-17",
       "title": "用 AI 生成几秒钟的精彩画面不难，但要撑起一部 105 分钟、2300 多个镜头的动画电影，如何保证人物、场景、光影和表演的一致性？由《姜子牙》导演李炜执导的《疍家风云》，历时 19 个月，将传统动画制作与可灵 AI 深度结合。这篇完整拆解了从实地采风、美术设计、手绘分镜到三维建模、AI 视频生成的制作流程，还附有龙舟竞渡、武打戏、多人戏等真实镜头的提示词和成片对比。做 AI 影视创作的朋友值得细读！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "最近 OpenAI 推出的 Persistent（持续推理模式），让不少人好奇，它和以往把推理强度拉满到底有什么区别？作者通过几个通俗易懂的例子，拆解了 AI 如何感知时间、分配任务、根据反馈调整策略。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "同样是让 AI 操作电脑，为什么 OpenAI 的 Skydive 能快这么多？以往的 AI 每操作一步都要重新截图、分析、再执行，而 Skydive 可以一边看屏幕、一边听你说话，同时实时做出操作。作者拆解了 Skydive 背后的技术架构，以及它如何在响应速度和使用成本之间做取舍。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "写报告从一天缩短到两小时，开发一个功能从三天缩短到半天，为什么每个人都用上了 AI，整个团队的效率却没有成倍提升？梦飞以团队协作产品 Mira 为例，拆解了如何让同事直接接手彼此的 AI 任务，共享工作进度和历史对话，减少反复沟通与交接的成本。从个人提效到组织提效，这中间的断层，或许正藏着下一波 AI 创业机会。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "从零开始写歌、控制曲风和人声，到旋律改编、分轨导出，再到搭配 GPT-6.3 Astra 分析音频、还原音色和完成混音，每一步都有详细讲解。文末还附赠了覆盖 50 种曲风的 100 套提示词模板，想尝试 AI 音乐创作的朋友可以直接拿去练手！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "从年初一张图加一句话生成视频，到如今制作 4K 短片、生成 3D 场景，甚至让 AI 同事进飞书群接活，字节这一年的 AI 模型到底进化到了什么程度？",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "PixVerse V7 在真实的影视、广告和短视频创作中，到底能做到什么程度？四位导演结合自己的实战案例，分享了如何设计多镜头提示词、控制画面节奏、保持角色一致性，以及让 AI 批量生成视频。错过直播的朋友，可以直接看这份整理，文末附嘉宾原版提示词获取方式。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 34,
+  "count_7d": 40,
   "updates_7d": [
     {
       "date": "2026-12-17",
       "title": "用 AI 生成几秒钟的精彩画面不难，但要撑起一部 105 分钟、2300 多个镜头的动画电影，如何保证人物、场景、光影和表演的一致性？由《姜子牙》导演李炜执导的《疍家风云》，历时 19 个月，将传统动画制作与可灵 AI 深度结合。这篇完整拆解了从实地采风、美术设计、手绘分镜到三维建模、AI 视频生成的制作流程，还附有龙舟竞渡、武打戏、多人戏等真实镜头的提示词和成片对比。做 AI 影视创作的朋友值得细读！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "最近 OpenAI 推出的 Persistent（持续推理模式），让不少人好奇，它和以往把推理强度拉满到底有什么区别？作者通过几个通俗易懂的例子，拆解了 AI 如何感知时间、分配任务、根据反馈调整策略。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "同样是让 AI 操作电脑，为什么 OpenAI 的 Skydive 能快这么多？以往的 AI 每操作一步都要重新截图、分析、再执行，而 Skydive 可以一边看屏幕、一边听你说话，同时实时做出操作。作者拆解了 Skydive 背后的技术架构，以及它如何在响应速度和使用成本之间做取舍。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "写报告从一天缩短到两小时，开发一个功能从三天缩短到半天，为什么每个人都用上了 AI，整个团队的效率却没有成倍提升？梦飞以团队协作产品 Mira 为例，拆解了如何让同事直接接手彼此的 AI 任务，共享工作进度和历史对话，减少反复沟通与交接的成本。从个人提效到组织提效，这中间的断层，或许正藏着下一波 AI 创业机会。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "从零开始写歌、控制曲风和人声，到旋律改编、分轨导出，再到搭配 GPT-6.3 Astra 分析音频、还原音色和完成混音，每一步都有详细讲解。文末还附赠了覆盖 50 种曲风的 100 套提示词模板，想尝试 AI 音乐创作的朋友可以直接拿去练手！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "从年初一张图加一句话生成视频，到如今制作 4K 短片、生成 3D 场景，甚至让 AI 同事进飞书群接活，字节这一年的 AI 模型到底进化到了什么程度？",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "PixVerse V7 在真实的影视、广告和短视频创作中，到底能做到什么程度？四位导演结合自己的实战案例，分享了如何设计多镜头提示词、控制画面节奏、保持角色一致性，以及让 AI 批量生成视频。错过直播的朋友，可以直接看这份整理，文末附嘉宾原版提示词获取方式。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
