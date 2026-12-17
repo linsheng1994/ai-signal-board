@@ -1,50 +1,25 @@
 {
-  "generated_at": "2026-12-17T11:27:52.344110Z",
+  "generated_at": "2026-12-17T17:17:46.350832Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
-  "latest_date": "2026-12-16",
-  "count_today": 7,
+  "latest_date": "2026-12-17",
+  "count_today": 1,
   "updates_today": [
     {
-      "date": "2026-12-16",
-      "title": "最近 GPT-6.3 Astra 生成的 3D 游戏刷屏了，但大家有没有好奇过，为什么一个画面精美、能自由探索的 3D 水下世界，整个文件却只有 97KB？作者拆解了两款 AI 生成的网页游戏，揭开了背后的 PCG（程序化内容生成）技术。他还做了一个游戏拆解工作台，感兴趣的朋友可以看看，这些惊艳的视觉效果究竟是怎么实现的。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "收藏了 100 条 AI 视频运镜提示词，真正做视频时，还是不知道该用哪一条、不同镜头之间又该怎么衔接？作者把萝卜哥分享的 100 条运镜提示词变成了看得见的实战案例，拆解了不同场景下的运镜选择、组合技巧和情绪表达。更贴心的是，他还把这套方法做成了开源 Skill，只需描述想拍的内容，AI 就能帮你设计分镜、生成对应的运镜提示词。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "当你让 AI 修复一个 Bug，它是如何一步步找到问题、修改代码、验证结果，甚至在任务中断后接着干活的？这背后离不开一套让模型能够自主执行任务的系统，也就是 Agent Harness。Pi 是学习这套架构的经典开源项目。作者结合 Pi 1.8 的源码和大量图解，拆解了模型调用、工具执行、上下文管理、任务恢复和效果评测等核心环节。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "和 AI 聊得越久，对话记录就越多，模型能记住的内容却有限。那直接删掉早期的聊天记录不就好了？实际上，这样做反而可能让 AI 回复更慢、使用成本更高。对于正在搭建 AI 智能体的开发者，如何兼顾长期记忆、响应速度和使用成本，这篇值得细读。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "只靠一只小米电视遥控器和一张嘴，能完成多少电脑操作？卡尔把 OpenAI 的 Skydive 实测到了凌晨四点，全程没碰键盘，靠语音指挥 AI 搜集热门选题、整理备忘录、修改 PPT，还花了 23 分钟粗剪并导出了一条两分钟的视频。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "原本想靠 AI 减轻工作负担，结果每天都得给不同的智能体分配任务、盯进度、验收成果，自己反倒成了全职 AI 管理员。能不能让 AI 主动发现工作、安排分工，只在需要决策时找人？作者结合团队的真实实践，分享了如何从一个具体目标出发，逐步搭建一套能主动推动团队工作的 AI 系统。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "全新视频模型 Seedance 2.6发布了，还提前预告了 3.0 的到来！这次升级，能解决 AI 视频创作者一直头疼的动作僵硬、表情失真、多人站位混乱等问题吗？一起跟随小歪来看看！",
+      "date": "2026-12-17",
+      "title": "用 AI 生成几秒钟的精彩画面不难，但要撑起一部 105 分钟、2300 多个镜头的动画电影，如何保证人物、场景、光影和表演的一致性？由《姜子牙》导演李炜执导的《疍家风云》，历时 19 个月，将传统动画制作与可灵 AI 深度结合。这篇完整拆解了从实地采风、美术设计、手绘分镜到三维建模、AI 视频生成的制作流程，还附有龙舟竞渡、武打戏、多人戏等真实镜头的提示词和成片对比。做 AI 影视创作的朋友值得细读！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 41,
+  "count_7d": 34,
   "updates_7d": [
+    {
+      "date": "2026-12-17",
+      "title": "用 AI 生成几秒钟的精彩画面不难，但要撑起一部 105 分钟、2300 多个镜头的动画电影，如何保证人物、场景、光影和表演的一致性？由《姜子牙》导演李炜执导的《疍家风云》，历时 19 个月，将传统动画制作与可灵 AI 深度结合。这篇完整拆解了从实地采风、美术设计、手绘分镜到三维建模、AI 视频生成的制作流程，还附有龙舟竞渡、武打戏、多人戏等真实镜头的提示词和成片对比。做 AI 影视创作的朋友值得细读！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
     {
       "date": "2026-12-16",
       "title": "最近 GPT-6.3 Astra 生成的 3D 游戏刷屏了，但大家有没有好奇过，为什么一个画面精美、能自由探索的 3D 水下世界，整个文件却只有 97KB？作者拆解了两款 AI 生成的网页游戏，揭开了背后的 PCG（程序化内容生成）技术。他还做了一个游戏拆解工作台，感兴趣的朋友可以看看，这些惊艳的视觉效果究竟是怎么实现的。",
@@ -208,46 +183,6 @@
     {
       "date": "2026-12-12",
       "title": "不给参考图，仅靠 AI 写代码，能做出什么水平的视觉作品？阿真实测了 GPT-6.3 Astra、Fable 5.2 和 Gemini 4 Carbon，从还原1851年伦敦水晶宫到制作3D游戏、动态PPT和商业广告，部分案例还提供了同题对比。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "老金用开源桌宠接入实时语音助手 MOSS-Live 1.1，测了三个场景：边聊边改晚餐要求、开摄像头聊穿搭、共享屏幕梳理工作。想做语音助手或桌面机器人的朋友，可以看看它怎么把聊天和查资料分开，让两件事同时进行的。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "如果你也想做剧情科普或带货短视频，这篇文章不容错过。作者拆解了这类视频的制作流程：用豆包写对话、拆分镜，把脚本切成 15 秒片段，再用 LibTV 固定角色和声音，最后在剪映里拼接、加字幕。文中有可复用的提示词，也讲了怎么避免换镜头就换脸、换声音。你可以先拿一个自己熟悉的选题上手试试！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "你是否也遇到过AI Agent一做长任务就反复翻文件、忘了查过什么的问题？文中结合实测案例解释了为什么删得勤反而可能增加成本。下次如果遇到长任务掉链子，可以先看看哪些信息要随手可见、哪些按需查回，再决定怎么压缩。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "不画多边形模型，怎么做出一款 3D 像素游戏，甚至让角色在游戏里像蜡一样融化？作者用公式定义物体形状，再用大量细小的点呈现表面细节，最后把画面收进一套 32 色主色板，最后做出了统一的像素质感。一起来看看！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "OpenAI 在 2026 年 12 月 11 日发布 GPT-6.3 Astra。我们把新能力、价格和社区实测的案例整理到了一起。如果你正考虑拿它做开发或内容创作，可以先看看。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Midjourney 发布了 v9，选择持续深耕审美，牺牲一部分细节精度，走出独特路线。汗青这篇思考或许能帮你看懂不同图像模型的取舍逻辑，理解审美在 AI 产品里稀缺的价值。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "AI 生成的角色单看挺像像素画，放进游戏里却边缘发糊，跟背景也不像同一个画风？这篇文章用改造前后的对比图，拆解了 8 条像素风规则，适合第一次用 AI 做像素游戏、想把画面做得更统一的朋友做参考。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
