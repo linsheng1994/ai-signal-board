@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:50:20.962593Z",
+  "generated_at": "2026-12-24T21:03:43.969100Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
@@ -48,7 +48,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 43,
+  "count_7d": 36,
   "updates_7d": [
     {
       "date": "2026-12-23",
@@ -228,41 +228,6 @@
     {
       "date": "2026-12-19",
       "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "明明AI写完代码告诉你测试全部通过，为什么一上手还是满屏 Bug？当AI同时负责编写代码和测试时，一旦理解错了需求，连验证答案的标准也会跟着出错。经常用 AI 开发产品的朋友，可以从最不希望出错的一个功能开始，把每次都要手动检查的步骤变成自动化测试，逐步减少自己反复验收的工作量。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "前几天，卡兹克用 GPT-6.3 Astra 复原圆明园的视频登上微博热搜第一，仅视频号播放量就接近千万。如今，这套完整的 3D 创作工作流终于公开了！从如何让 AI 操控 Blender 建模、对照参考资料自主检查和修改，到大型场景的性能优化、并行渲染，卡兹克把整个制作过程和踩过的坑都拆解了出来。即使不懂代码和建模，也可以从一个简单的 3D 物件开始，逐步搭建属于自己的三维世界。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "为什么明明只问了 AI 一句话，它却要思考半天？为什么模型能读上百万字的资料，却依然会遗漏关键信息？作者从一个面包店客服的例子出发，结合 Anthropic 的工程实践，一步步拆解提示词工程和上下文工程的区别，并深入到大模型的底层原理，解释了为什么信息越多，AI 的注意力反而越容易被分散。想系统学习 Agent 上下文工程的朋友，可以从这篇入门，先弄懂为什么要给 AI 做信息筛选，再去研究具体怎么做。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "为什么别人的成功经验，照搬到自己身上却不管用？因为我们在模仿别人解决问题的方式时，往往也默认接受了对方的前提和假设，却忽略了这些条件是否同样适用于自己。经常听人提起「第一性原理」，究竟该怎么用到日常工作和生活中？",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "一泽开发的 Chat Memo，打通了 18 家主流 AI 平台的对话记录，换个工具也能接着之前的进度干活，还能跨平台检索历史灵感、复盘工作进展。对话自动备份、全局搜索和自由导出永久免费，跨 AI 记忆互通为付费功能。经常切换多个 AI 工具的朋友可以试试！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "AI一天就能写完代码，为什么一个新功能上线还要等20天？Anthropic在最新实践指南中举了个例子：20 天的开发周期里，有15天都在等待，光等人审代码就占了7天。一起来看看如何让 AI 带来的效率提升，真正转化为产品上线速度。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "AI 生成的像素场景看着很精致，可一放进游戏里，角色走不到桌子后面，坐不上椅子，连家具和人物的比例都对不上。如何让一张好看的像素图真正变成可玩的游戏地图？作者开源了一套像素场景制作Skill，先用简单的三维模型确定空间布局，再交给 Nano Banana 3 绘制光影和细节，最后加入角色行走、物体遮挡和场景互动。文中配有咖啡厅、魔法酒馆等完整案例，零美术基础也能跟着搭建自己的像素世界。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
